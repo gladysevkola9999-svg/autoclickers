@@ -1,3 +1,0 @@
--keep class ru.mcclicker.ClickService { *; }
--keep class ru.mcclicker.IClickService$Stub { *; }
--keep class rikka.shizuku.** { *; }
