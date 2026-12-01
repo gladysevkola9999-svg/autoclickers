@@ -17,10 +17,14 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # cache: false — кэш Gradle на бесплатных раннерах часто отдаёт 400/503,
+      # из-за этого в логах куча "Failed to save cache entry". На сборку не влияет,
+      # но без кэша лог чистый и ошибку видно сразу.
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v3
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+          cache-disabled: true
 
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon --stacktrace
