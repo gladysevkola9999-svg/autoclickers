@@ -1,0 +1,7 @@
+-keep class ru.mcclicker.ClickService { *; }
+-keep class ru.mcclicker.IClickService$Stub { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class io.github.muntashirakon.adb.** { *; }
+-keep class org.bouncycastle.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn javax.naming.**
